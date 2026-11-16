@@ -1,3 +1,0 @@
-﻿INJECT_OR_CREATE:concept_hyperpower = {}
-
-INJECT_OR_CREATE:concept_superpower = {}
