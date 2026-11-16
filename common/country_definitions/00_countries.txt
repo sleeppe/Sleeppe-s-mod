@@ -5261,5 +5261,66 @@ ULT = { # Ulta
 	capital = STATE_SAKHALIN
 }
 
+MNL = { # Mingrelia
+	color = { 184 138 156 }
+
+	country_type = unrecognized
+
+	tier = principality
+
+	cultures = { georgian }
+
+	capital = STATE_GREATER_CAUCASUS
+
+	regnal_numbers = {
+		Levan = 5
+	}
+}
+
+SVN = { # Svaneti
+	color = { 64 158 118 }
+
+	country_type = unrecognized
+
+	tier = principality
+
+	cultures = { georgian }
+
+	capital = STATE_GREATER_CAUCASUS
+}
+
+TKI = { # Tarki
+	color = { 180 150 90 }
+
+	country_type = unrecognized
+
+	tier = principality
+
+	cultures = { caucasian_turk }
+
+	capital = STATE_DAGESTAN
+}
+
+BKH = {
+	color = { 120 140 110 }
+
+	country_type = unrecognized
+
+	tier = principality
+
+	cultures = { kazak }
+	capital = STATE_URALSK
+}
+
+RSR = { # Russian Civil War Tag
+	color = { 122 62 128 }
+
+	country_type = recognized
+
+	tier = empire
+
+	cultures = { russian }
+	capital = STATE_INGRIA
+}
 # modded
 
