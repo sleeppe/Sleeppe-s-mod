@@ -1,0 +1,188 @@
+﻿#MODIFIED STATES
+STATE_DOBRUDJA = {
+    id = 109
+    subsistence_building = "building_subsistence_farm"
+    provinces = { "x50F5CB" "x7763F3" "x7F25CD" "xB06121" "xD9E021" }
+    traits = { "state_trait_danube_river" }
+    city = "xB06121"
+    port = "xB06121"
+    farm = "xD9E021"
+    mine = "x7763F3"
+    wood = "x7F25CD"
+    arable_land = 3
+    arable_resources = { "building_wheat_farm" "building_livestock_ranch" "building_cotton_plantation" "building_tobacco_plantation" "building_vineyard" }
+    capped_resources = {
+        building_logging_camp = 9
+        building_fishing_wharf = 3
+    }
+    naval_exit_id = 3036
+    min_cold_effect = 0.00
+    max_cold_effect = 0.38
+}
+
+STATE_BULGARIA = {
+    id = 113
+    subsistence_building = "building_subsistence_farm"
+    provinces = { "x2038F6" "x52BF3E" "x64275F" "x6768DB" "x71A0A0" "xB4F1D6" "xC2E2B9" "xC59A98" "xC866AF" "xCDD237" "xD06121" "xE8D59C" "xEC96F3" "xEFEAA0" "xF0A0A0" }
+    traits = { "state_trait_danube_river" }
+    city = "xC59A98"
+    port = "xF0A0A0"
+    farm = "x64275F"
+    mine = "x71A0A0"
+    wood = "x6768DB"
+    arable_land = 35
+    arable_resources = { "building_wheat_farm" "building_livestock_ranch" "building_cotton_plantation" "building_vineyard" }
+    capped_resources = {
+        building_copper_mine = 6
+        building_logging_camp = 13
+        building_fishing_wharf = 2
+    }
+    naval_exit_id = 3036
+    min_cold_effect = 0.00
+    max_cold_effect = 0.35
+}
+
+STATE_BESSARABIA = {
+    id = 174
+    subsistence_building = "building_subsistence_farm"
+    provinces = { "x1E1DEF" "x53D7E0" "x622837" "x712161" "x79D62E" "x8ACA9B" "xE7274A" "xFC9EFE" "xFDE796" }
+    city = "xFC9EFE"
+    farm = "xE7274A"
+    mine = "xFDE796"
+    wood = "x1E1DEF"
+    arable_land = 50
+    arable_resources = { "building_wheat_farm" "building_livestock_ranch" "building_cotton_plantation" "building_vineyard" }
+    capped_resources = {
+        building_logging_camp = 4
+    }
+    min_cold_effect = 0.00
+    max_cold_effect = 0.43
+}
+
+
+STATE_WALLACHIA = {
+    id = 173
+    subsistence_building = "building_subsistence_farm"
+    provinces = { "x019D5F" "x020F11" "x2164E0" "x2613E8" "x31E021" "x582A74" "x690E91" "x81C7F3" "x9E90C5" "xAB774D" "xB0E020" "xC6AC43" "xD11E19" "xE0A321" "xEF53AF" "xF9AA0F" }
+    traits = { "state_trait_danube_river" }
+    city = "xD11E19"
+    farm = "x2164E0"
+    mine = "x9E90C5"
+    wood = "x019D5F"
+    arable_land = 85
+    arable_resources = { "building_wheat_farm" "building_livestock_ranch" "building_silk_plantation" "building_cotton_plantation" "building_vineyard" }
+    capped_resources = {
+        building_coal_mine = 63
+        building_iron_mine = 19
+        building_sulfur_mine = 13
+        building_logging_camp = 10
+    }
+    resource = {
+        type = "building_oil_rig"
+        undiscovered_amount = 80
+    }
+    min_cold_effect = 0.00
+    max_cold_effect = 0.39
+}
+
+STATE_BUKOVINA = {
+    id = 922
+    subsistence_building = "building_subsistence_farm"
+    provinces = { "x31A0A0" "x7E6263" "xE7C6D6" "x94565D" }
+    city = "x7E6263"
+    farm = "x94565D"
+    mine = "xE7C6D6"
+    wood = "x31A0A0"
+    arable_land = 100
+    arable_resources = { "building_wheat_farm" "building_livestock_ranch" "building_vineyard" }
+    capped_resources = {
+        building_iron_mine = 4
+        building_coal_mine = 3
+        building_logging_camp = 7
+    }
+    min_cold_effect = 0.02
+    max_cold_effect = 0.51
+}
+
+#ADDED STATES
+
+STATE_SOUTHERN_DOBRUDJA = {
+    id = 5000
+    subsistence_building = "building_subsistence_farm"
+    provinces = { "x316021" "xA3D7CE" "x940C8D" "xb55757" }
+    traits = { "state_trait_danube_river" }
+    city = "xA3D7CE"
+    port = "x316021"
+    farm = "x316021"
+    mine = "x940C8D"
+    wood = "xb55757"
+    arable_land = 10
+    arable_resources = { "building_wheat_farm" "building_livestock_ranch" "building_cotton_plantation" "building_tobacco_plantation" "building_vineyard" }
+    capped_resources = {
+        building_logging_camp = 3
+        building_fishing_wharf = 3
+    }
+    naval_exit_id = 3036
+    min_cold_effect = 0.00
+    max_cold_effect = 0.36
+}
+
+STATE_BUDJAK = {
+    id = 5001
+    subsistence_building = "building_subsistence_farm"
+    provinces = { "xB0E0A0" "x6BF7B8" "x8955DF" "x5F2259" "x23621B" }
+    city = "x23621B"
+    port = "x23621B"
+    farm = "x6BF7B8"
+    mine = "xB0E0A0"
+    wood = "x5F2259"
+    arable_land = 50
+    arable_resources = { "building_wheat_farm" "building_livestock_ranch" "building_cotton_plantation" "building_vineyard" }
+    capped_resources = {
+        building_logging_camp = 2
+        building_fishing_wharf = 9
+    }
+    naval_exit_id = 3036
+    min_cold_effect = 0.00
+    max_cold_effect = 0.41
+}
+
+STATE_OLTENIA = {
+    id = 5002
+    subsistence_building = "building_subsistence_farm"
+    provinces = { "x51E021" "x743F1C" "xF76B20" "xECC1DC" "xF6E6E3" "xD28965" "xE02121" "x016C07" }
+    traits = { "state_trait_danube_river" }
+    city = "xECC1DC"
+    farm = "x743F1c"
+    mine = "x016C07"
+    wood = "xd28965"
+    arable_land = 35
+    arable_resources = { "building_wheat_farm" "building_livestock_ranch" "building_silk_plantation" "building_cotton_plantation" "building_vineyard" }
+    capped_resources = {
+        building_coal_mine = 5
+        building_iron_mine = 2
+        building_sulfur_mine = 1
+        building_logging_camp = 8
+    }
+    min_cold_effect = 0.00
+    max_cold_effect = 0.39
+}
+
+STATE_SOUTH_BUKOVINA = {
+    id = 5003
+    subsistence_building = "building_subsistence_farm"
+    provinces = { "x85997D" "x00A7F4" "xFFCCDA" "x067DF0" }
+    city = "x85997D"
+    farm = "x067DF0"
+    mine = "x00A7F4"
+    wood = "xFFCCDA"
+    arable_land = 100
+    arable_resources = { "building_wheat_farm" "building_livestock_ranch" "building_vineyard" }
+    capped_resources = {
+        building_iron_mine = 4
+        building_coal_mine = 3
+        building_logging_camp = 7
+    }
+    min_cold_effect = 0.02
+    max_cold_effect = 0.51
+}
