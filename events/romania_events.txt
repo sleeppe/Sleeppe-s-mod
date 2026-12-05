@@ -334,8 +334,10 @@ romania.4 = {
 	immediate = {
         random_scope_state = {
         	limit = {
-				state_region = s:STATE_BESSARABIA
-				state_region = s:STATE_BUDJAK
+				OR = {
+					state_region = s:STATE_BESSARABIA
+					state_region = s:STATE_BUDJAK
+				}
         	}
         	save_scope_as = south_bessarabia_cession
         }

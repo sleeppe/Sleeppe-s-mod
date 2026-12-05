@@ -1,9 +1,9 @@
 {
-    "name" : "Sleeppe's Mod",
+    "name" : "Sleeppe's Beta",
     "id" : "",
     "version" : "3.0",
     "game_id" : "victoria3",
-    "supported_game_version" : "1.15.2",
+    "supported_game_version" : "1.15.3",
     "short_description" : "MP mod",
     "tags" : [ "Balance", "Historical" ],
     "relationships" : [ ],

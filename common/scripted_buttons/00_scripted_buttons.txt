@@ -1081,13 +1081,17 @@ je_south_bessarabian_retrocession = {
 		NOT = { has_variable = south_bessarabia_cession_in_progress }
 		NOR = {
 			any_scope_state = {
-				state_region = s:STATE_BESSARABIA
-				state_region = s:STATE_BUDJAK
+				OR = {
+					state_region = s:STATE_BESSARABIA
+					state_region = s:STATE_BUDJAK
+				}
 			}
 			any_subject_or_below = {
 				any_scope_state = {
-					state_region = s:STATE_BESSARABIA
-					state_region = s:STATE_BUDJAK
+					OR = {
+						state_region = s:STATE_BESSARABIA
+						state_region = s:STATE_BUDJAK
+					}
 				}
 			}
 		}
@@ -1106,8 +1110,10 @@ je_south_bessarabian_retrocession = {
 	            NOT = {
 	            	has_war_with = ROOT
 	            	any_scope_state = {
-	            		state_region = s:STATE_BESSARABIA
-						state_region = s:STATE_BUDJAK
+						OR = {
+							state_region = s:STATE_BESSARABIA
+							state_region = s:STATE_BUDJAK
+						}	
 	            	}
 	            }
 	            has_interest_marker_in_region = ROOT.capital.region
@@ -1175,10 +1181,12 @@ je_south_bessarabian_retrocession = {
 				NOT = { ROOT = this }
 				relations:root >= 25
 				NOT = { has_war_with = ROOT }
-				any_scope_state = {
-					state_region = s:STATE_BESSARABIA
-					state_region = s:STATE_BUDJAK
-				}
+	        	any_scope_state = {
+					OR = {
+						state_region = s:STATE_BESSARABIA
+						state_region = s:STATE_BUDJAK
+					}	
+	            }
 			}
 	   		trigger_event = { id = romania.4 }
 		}
